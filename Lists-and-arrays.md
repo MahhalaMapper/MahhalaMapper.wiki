@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Lists and arrays](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Lists-and-arrays.md).

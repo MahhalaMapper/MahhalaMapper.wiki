@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Expression translation](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Expression-Translation-(UseAsDataSource).md).

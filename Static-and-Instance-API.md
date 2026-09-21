@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Static and instance API](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Static-and-Instance-API.md).

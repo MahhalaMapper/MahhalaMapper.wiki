@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Configuration](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Configuration.md).

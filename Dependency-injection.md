@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Dependency injection](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Dependency-injection.md).

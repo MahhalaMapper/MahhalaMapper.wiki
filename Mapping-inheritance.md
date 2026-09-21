@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Mapping inheritance](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Mapping-inheritance.md).

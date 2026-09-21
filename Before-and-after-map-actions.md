@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Before and after map actions](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Before-and-after-map-actions.md).

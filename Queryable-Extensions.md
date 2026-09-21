@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Queryable extensions](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Queryable-Extensions.md).

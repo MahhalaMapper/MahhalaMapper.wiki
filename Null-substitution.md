@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Null substitution](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Null-substitution.md).

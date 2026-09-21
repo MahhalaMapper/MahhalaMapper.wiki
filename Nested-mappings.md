@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Nested mappings](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Nested-mappings.md).

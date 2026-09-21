@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Custom value resolvers](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Custom-value-resolvers.md).

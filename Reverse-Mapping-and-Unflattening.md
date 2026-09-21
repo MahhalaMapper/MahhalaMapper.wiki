@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Reverse mapping and unflattening](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Reverse-Mapping-and-Unflattening.md).

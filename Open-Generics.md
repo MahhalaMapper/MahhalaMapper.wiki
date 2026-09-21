@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Open generics](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Open-Generics.md).

@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for this topic is [Dynamic and ExpandoObject mapping](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/Dynamic-and-ExpandoObject-Mapping.md).

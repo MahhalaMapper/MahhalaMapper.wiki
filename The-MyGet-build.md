@@ -1,0 +1,1 @@
+The maintained MahhalaMapper documentation for package feeds is [The MyGet build](https://github.com/MahhalaMapper/MahhalaMapper/blob/main/docs/source/The-MyGet-build.md).
